@@ -27,7 +27,7 @@
 ---
 
 ## 💫 About Me
-
+  
 💻 **B.Tech Computer Science Engineering (3rd Year)**  
 🇮🇳 Based in **India**  
 ☕ Primary language: **Java**  
