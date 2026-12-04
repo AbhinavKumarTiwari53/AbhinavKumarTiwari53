@@ -59,7 +59,13 @@
 
 
 ---
+## 🏆 GitHub Achievements
 
+<p align="center">
+  <img src="https://img.shields.io/badge/YOLO-Merged_without_Review-ff69b4?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Quickdraw-Closed_Issue_Fast-blue?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/Pull_Shark-Merged_PRs-success?style=for-the-badge&logo=github" />
+</p>
 
 <!-- ===== MODERN HERO ===== -->
 <p align="center">
